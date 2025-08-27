@@ -1,1 +1,1 @@
-# web-development-fundamentals-project
+# Web Development Fundamentals Project
