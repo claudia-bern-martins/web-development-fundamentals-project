@@ -69,7 +69,8 @@
                     
                     <label>
                         Country
-                        <select id="country" name="country" required>                            
+                        <select id="country" name="country" required>
+                            <option value="">Choose your country</option>                            
                             <!-- list retrieved from https://stackoverflow.com/questions/53388003/select-country-dropdown-in-html-page -->
                             <option value="AF">Afghanistan</option>
                             <option value="AX">Åland Islands</option>
@@ -333,6 +334,7 @@
                     <label>
                         Which pet are you looking to adopt?
                         <select required>
+                            <option value="">---</option>     
                             <option value="cat-cleo">[CAT] Cleo</option>
                             <option value="cat-finn">[CAT] Finn</option>
                             <option value="cat-luna">[CAT] Luna</option>
@@ -350,24 +352,24 @@
 
                     <fieldset>
                         <legend>Where do you live?</legend>
-                        <input type="radio" name="house-type" value="own-apartment" >
+                        <input type="radio" name="house-type" id="own-apartment" value="own-apartment" >
                         <label for="own-apartment">Apartment (own)</label>
-                        <input type="radio" name="house-type" value="rented-apartment" >
+                        <input type="radio" name="house-type" id="rented-apartment" value="rented-apartment" >
                         <label for="rented-apartment">Apartment (rented)</label>
-                        <input type="radio" name="house-type" value="own-house" >
+                        <input type="radio" name="house-type" id="own-house" value="own-house" >
                         <label for="own-house">House (own)</label>
-                        <input type="radio" name="house-type" value="rented-house" >
+                        <input type="radio" name="house-type" id="rented-house" value="rented-house" >
                         <label for="rented-house">House (rented)</label>
-                        <input type="radio" name="house-type" value="other-house" >
+                        <input type="radio" name="house-type" id="other-house" value="other-house" >
                         <label for="other-house">Other</label>
                     </fieldset>
 
                     <fieldset>
                         <legend>Does your house have a yard or an open space?</legend>
-                        <input type="radio" name="house-yard-open" value="yes">
-                        <label for="yes">Yes</label>
-                        <input type="radio" name="house-yard-open" value="no">
-                        <label for="no">No</label>
+                        <input type="radio" name="house-yard-open" id="house-yard-open-yes" value="yes">
+                        <label for="house-yard-open-yes">Yes</label>
+                        <input type="radio" name="house-yard-open" id="house-yard-open-no" value="no">
+                        <label for="house-yard-open-no">No</label>
                     </fieldset>
 
                     <label>
@@ -380,7 +382,6 @@
                         <textarea rows="5" cols="50"></textarea>
                     </label>
                 </div>
-            </div>
             <input type="submit" value="Submit Form" >
             </form>
         </main>
