@@ -1,0 +1,122 @@
+@font-face {
+  font-family: 'Quicksand';
+  src: local('Quicksand'), 
+       url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap') format('truetype'),
+       url('../fonts/Quicksand-VariableFont_wght.ttf') format('truetype'),
+}
+
+@font-face {
+  font-family: 'Raleway';
+  src: local('Raleway'), 
+       url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap') format('truetype'),
+       url('../fonts/Raleway-VariableFont_wght.ttf') format('truetype'),
+}
+
+:root {
+    --pw-pale-green: #88e788;
+    --pw-light-blue: #90d5ff;
+    --pw-light-blue-darker: #58bbf8;
+    --pw-dark-purple: #520352;
+}
+
+* {
+    font-family: "Raleway", "Quicksand", sans-serif;
+}
+
+body {
+    margin: 0;
+}
+
+.hero-banner {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 20px;
+    margin: 0;
+    background-color: var(--pw-pale-green);
+}
+
+.hero-logo {
+    width: 45%; 
+    justify-self: center;
+    align-items: center;
+    align-content: center;
+}
+
+.hero-logo a img {
+    max-width: 150px;
+}
+
+.hero-motto {
+    width: 55%;
+}
+
+nav {    
+    width: 100%;
+    margin: 20px;
+    display: flex;    
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 10px;
+}
+
+.nav-link {
+    background-color: var(--pw-light-blue);
+    width: 20%;
+    text-align: center;
+    padding: 5px;
+    font-weight: bold;
+}
+
+.current-page {
+    font-weight: 850;
+}
+
+.nav-link {
+    color: black;
+    border: 3px solid var(--pw-light-blue);
+}
+
+.nav-link:visited {
+    color: var(--pw-dark-purple) ;
+}
+
+.nav-link:hover {
+    border-color: var(--pw-pale-green);
+}
+
+.nav-link:active {
+    background-color: var(--pw-light-blue-darker);
+}
+
+main {
+    margin: 20px;
+}
+
+.pet-card {
+    display: grid;
+    border: 1px solid black; /* TODO */
+    grid-auto-flow: column;
+}
+
+img {
+    max-width: 250px; /*TODO*/
+}
+
+@media(max-width: 320px) {
+
+    img {
+        max-width: 150px;
+    }
+
+}
+@media(min-width: 769px) {
+
+    img {
+        max-width: 200px;
+    }
+
+}
