@@ -1,0 +1,46 @@
+@import 'styles.css';
+
+:root {
+    --pw-pink: #f5acce;
+    --pw-pale-pink: #f8d0e3;
+}
+
+.card-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    justify-items: center;
+    align-items: center;
+    width: 100%;
+}
+
+.card {
+    flex-direction: column;
+    align-items: center;
+    max-width: 400px;
+    height: 100%;
+    border-radius: 1em;
+}
+
+.female-pet-card {
+    background-color: var(--pw-pale-pink);
+    border: 3px solid var(--pw-pink);
+}
+
+.summary {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.summary img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 1em;
+    display: block;
+    margin: 0 auto;
+}
