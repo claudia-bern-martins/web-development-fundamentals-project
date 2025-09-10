@@ -13,6 +13,7 @@
 }
 
 :root {
+    --pw-light-green: #4CAF50;
     --pw-pale-green: #88e788;
     --pw-paler-green: #b5f0b5;
     --pw-lighter-blue: #bde3fa;
@@ -119,7 +120,7 @@ nav {
 }
 
 .nav-link:hover {
-    border-color: var(--pw-pale-green);
+    border-color: var(--pw-light-blue-darker);
 }
 
 .nav-link:active {

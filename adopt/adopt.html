@@ -4,7 +4,7 @@
         <meta charset="UTF-8" >
         <meta name="viewport" content="width=device-width, initial-scale=1.0" >
         <title>Paws & Whiskers</title>
-        <link rel="stylesheet" href="../css/styles.css">
+        <link rel="stylesheet" href="../css/adopt.css">
     </head>
     <body>
         <header>
@@ -30,38 +30,42 @@
                 <p> Please fill out the form below to apply for the adoption of one of our pets. Answer our questions with as much detail as possible. We will try to give feedback within 3 weeks. </p>
             </div>
             <form method="GET">
-                <div>
-                    <label>
+                <div class="form-row">
+                    <label class="title-label">
                         Name
-                        <input type="text" name="name" maxlength="80" required>
+                        <input class="input" type="text" name="name" maxlength="80" required>
                     </label>
 
-                    <label>
+                    <label class="title-label">
                         Email
-                        <input type="email" name="email" placeholder="example@domain.com" required>
+                        <input class="input" type="email" name="email" placeholder="example@domain.com" required>
                     </label>
 
-                    <label>
+                    <label class="title-label">
                         Date of birth
-                        <input type="date" name="dob" >
+                        <input class="input" type="date" name="dob" >
                     </label>
                 </div>
 
-                <div>
-                    <label>
+                <div class="form-row">
+                    <label class="title-label">
                         Street address
-                        <input type="text" id="street-address" name="street-address" required>
-                    </label>
-                    <label>
-                        Postal code
-                        <input type="text" id="postal-code" name="postal-code" required>
-                    </label>
-                    <label>
-                        City
-                        <input type="text" id="city" name="city" required>
+                        <input class="input" type="text" id="street-address" name="street-address" required>
                     </label>
                     
-                    <label>
+                    <label class="title-label">
+                        Postal code
+                        <input class="input" type="text" id="postal-code" name="postal-code" required>
+                    </label>
+                </div>
+
+                <div class="form-row">
+                    <label class="title-label">
+                        City
+                        <input class="input" type="text" id="city" name="city" required>
+                    </label>
+                        
+                    <label class="title-label">
                         Country
                         <select id="country" name="country" required>
                             <option value="">Choose your country</option>                            
@@ -317,15 +321,17 @@
                             <option value="ZW">Zimbabwe</option>
                         </select>
                     </label>
+                    </div>
                 </div>
 
-                <div>
-                    <label>
+                <div class="form-row">
+                    <label class="title-label">
                         What's your reason for wanting to adopt a pet?
                         <textarea rows="5" cols="50" required></textarea>
                     </label>
-
-                    <label>
+                </div>
+                <div class="form-row">
+                    <label class="title-label">
                         Which pet are you looking to adopt?
                         <select required>
                             <option value="">---</option>     
@@ -344,39 +350,57 @@
                         </select>
                     </label>
 
-                    <fieldset>
-                        <legend>Where do you live?</legend>
-                        <input type="radio" name="house-type" id="own-apartment" value="own-apartment" >
-                        <label for="own-apartment">Apartment (own)</label>
-                        <input type="radio" name="house-type" id="rented-apartment" value="rented-apartment" >
-                        <label for="rented-apartment">Apartment (rented)</label>
-                        <input type="radio" name="house-type" id="own-house" value="own-house" >
-                        <label for="own-house">House (own)</label>
-                        <input type="radio" name="house-type" id="rented-house" value="rented-house" >
-                        <label for="rented-house">House (rented)</label>
-                        <input type="radio" name="house-type" id="other-house" value="other-house" >
-                        <label for="other-house">Other</label>
-                    </fieldset>
-
-                    <fieldset>
-                        <legend>Does your house have a yard or an open space?</legend>
-                        <input type="radio" name="house-yard-open" id="house-yard-open-yes" value="yes">
-                        <label for="house-yard-open-yes">Yes</label>
-                        <input type="radio" name="house-yard-open" id="house-yard-open-no" value="no">
-                        <label for="house-yard-open-no">No</label>
-                    </fieldset>
-
-                    <label>
+                    <label class="title-label">
                         How many pets do you currently own?
-                        <input type="number" min="0" max="10" required>
+                        <input class="input" type="number" min="0" max="10" required>
                     </label>
 
-                    <label>
+                    <div class="fieldset-group">
+                        <fieldset>
+                            <legend>Where do you live?</legend>
+                            <div>
+                                <input class="radio" type="radio" name="house-type" id="own-apartment" value="own-apartment" >
+                                <label for="own-apartment" class="option-label">Apartment (own)</label>
+                            </div>
+                            <div>
+                                <input class="radio" type="radio" name="house-type" id="rented-apartment" value="rented-apartment" >
+                                <label for="rented-apartment" class="option-label">Apartment (rented)</label>
+                            </div>
+                            <div>
+                                <input class="radio" type="radio" name="house-type" id="own-house" value="own-house" >
+                                <label for="own-house" class="option-label">House (own)</label>
+                            </div>
+                            <div>
+                                <input class="radio" type="radio" name="house-type" id="rented-house" value="rented-house" >
+                                <label for="rented-house" class="option-label">House (rented)</label>
+                            </div>
+                            <div>
+                                <input class="radio" type="radio" name="house-type" id="other-house" value="other-house" >
+                                <label for="other-house" class="option-label">Other</label>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Does your house have a yard or an open space?</legend>
+                            <div>
+                                <input class="radio" type="radio" name="house-yard-open" id="house-yard-open-yes" value="yes">
+                                <label for="house-yard-open-yes" class="option-label">Yes</label>
+                            </div>
+                            <div>
+                                <input class="radio" type="radio" name="house-yard-open" id="house-yard-open-no" value="no">
+                                <label for="house-yard-open-no" class="option-label">No</label>
+                            </div>
+                        </fieldset>
+                    </div>
+                </div>
+                    
+                <div class="form-row">
+                    <label class="title-label">
                         Please leave any additional comments or considerations here:
                         <textarea rows="5" cols="50"></textarea>
                     </label>
                 </div>
-            <input type="submit" value="Submit Form" >
+            <input class="submit-btn" type="submit" value="Submit Form" >
             </form>
         </main>
         <footer>

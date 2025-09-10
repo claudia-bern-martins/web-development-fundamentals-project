@@ -1,0 +1,81 @@
+@import 'styles.css';
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.title-label,
+.form-row fieldset legend {
+    flex: 1 1 300px;
+    font-weight: bold;
+}
+
+.input,
+select {
+    box-sizing: border-box;
+    width: 100%;
+    height: 30px;
+}
+
+input:invalid,
+select:invalid,
+textarea:invalid {
+    border: 2px solid red;
+}
+
+textarea {
+    width: 100%;
+}
+
+fieldset {
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 0;
+    flex-wrap: wrap;
+}
+
+.option-label {
+    font-weight: normal;
+}
+
+.fieldset-group {
+    width: 100%;
+    box-sizing: inherit;
+}
+
+.radio {
+    margin-right: 10px;
+    height: 15px;
+}
+
+.submit-btn {
+    background-color: var(--pw-light-green);
+    border: 2px solid var(--pw-light-green);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.submit-btn:hover {
+    background-color: var(--pw-pale-green);
+    border-color: var(--pw-pale-green);
+    color: black;
+}
+
+.submit-btn:active {
+    background-color: var(--pw-pale-green);
+    border-color: var(--pw-light-green);
+    color: black;
+}
+
+@media (min-width: 769px) {
+    fieldset {
+        flex-direction: row;
+    }
+}
